@@ -47,18 +47,6 @@ The workbook contains one sheet for PGA, each available PSA period, PGV, and
 PGD. Each sheet has rupture distances from 1 to 300 km and one column per
 selected magnitude. PGA and PSA are in g, PGV is in cm/s, and PGD is in cm.
 
-## Run from source
-
-Use Python 3.9 or 3.10 with the versions specified in `requirements.txt`.
-Make sure all four `.joblib` model files are present; the RFR model must be
-the actual model, not a Git LFS pointer.
-
-```powershell
-python -m pip install -r requirements.txt
-python test.py
-```
-
-See `README.md` and `ShowCase.ipynb` for more information about the models.
 
 ## Citation
 
