@@ -1,5 +1,7 @@
 # GUI-for-SP23-GMM
-This repository includes an exe file to run the Sedaghati and Pezeshk (2023) GMM for different input values, plots the distance scaling and response spectra and save the results in an excel file
+This repository includes an exe file to run the Sedaghati and Pezeshk (2023) GMM for different input values, plots the distance scaling and response spectra and save the results in an excel file. Just downnload the zip file, unzip it, and double click on GroundMotionGUI_compact_v2.exe and you will see the GUI.
+<img width="1176" height="769" alt="image" src="https://github.com/user-attachments/assets/64bd456f-3c2a-4c5b-b11e-2457c3ae7298" />
+
 
 # Sedaghati & Pezeshk (2023) GMM using NGA-West2
 
